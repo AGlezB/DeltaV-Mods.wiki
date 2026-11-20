@@ -1,6 +1,9 @@
 <!-- This wiki is published from the _wiki folder of the repository (MODDING.md, The users' wiki): edit it there.
 Changes made on the website are overwritten at the next publish. -->
 
+**WARNING**: Mods might break or work in unexpected ways if another mod or a DLC touches the same parts or changes the
+behavior of the base game functions the mod uses.
+
 Mods for **ΔV: Rings of Saturn**. Each mod is a small add-on that changes one thing in the game.
 Pick the ones you like: every mod works on its own.
 
@@ -28,13 +31,19 @@ These pages explain what each mod does, for players. The code, and the notes for
 - [DiveDisableAdrenalineBooster](DiveDisableAdrenalineBooster): your ship's Adrenaline booster starts every dive
   switched off.
 - [DiveSkipTransit](DiveSkipTransit): skips the cutscenes of a dive, or plays the trip to and from the rings faster.
-- [GeologyByMass](GeologyByMass): your geologist judges chunks by how much of a mineral they hold, not by what they
-  are worth.
+- [DroneAltPriorities](DroneAltPriorities): your tug and haul drones go for the most valuable chunks first.
+- [GeologyByMass](GeologyByMass): your geologist, your arm and your drones judge chunks by how much of a mineral they
+  hold, not by what they are worth.
 
 ### The HUD
 
 - [HudHideLabels](HudHideLabels): hides the titles on the screens of your ship's HUD.
 - [LidarLouderPing](LidarLouderPing): makes the LIDAR's ping louder, by as much as you choose.
+
+### Money
+
+- [MarketAdvisor](MarketAdvisor): a Trade button at the Mineral Market keeps the cash you want at hand and puts the
+  rest in ore, and the station menu tells you when there is a trade to make, or a service worth buying.
 
 ### Ships
 
@@ -64,7 +73,10 @@ Most of these mods only change what you see on screen. These also change how som
   starts every dive switched off, and that also holds back bullet time.
 - [DiveSkipTransit](DiveSkipTransit#changes-how-the-game-plays): the cutscenes are skipped, and what they would have
   cost is worked out instead.
-- [GeologyByMass](GeologyByMass#changes-how-the-game-plays): which chunks keep a full info box.
+- [DroneAltPriorities](DroneAltPriorities#changes-how-the-game-plays): which chunks your tug and haul drones work on
+  first.
+- [GeologyByMass](GeologyByMass#changes-how-the-game-plays): which chunks keep a full info box, and which ones the arm
+  and the drones go for.
 - [TransponderAltCodes](TransponderAltCodes#changes-how-the-game-plays): you can tell a ship's model from its code
   before you see it.
 
@@ -79,8 +91,9 @@ version of every mod, at the bottom under *Assets*.
 
 1. Find the game's folder: the one with `Delta-V.exe` in it.
 2. In it, make a new folder named `mods`.
-3. Put the zip of each mod you want in the `mods` folder. Don't unzip it. Keep only one version of each mod there:
-   if there are two, both load.
+3. Put the zip of each mod you want in the `mods` folder. Don't unzip it. To update a mod, put its new zip there the
+   same way: it has the same name as the old one, so it replaces it. Keep only one zip of each mod there: if there are
+   two, both load. Zips you downloaded before may have the mod's version in their name: take those out.
 4. Start the game with the option `--enable-mods`:
    - On Steam: right-click the game in your library, pick *Properties*, and type `--enable-mods` under *Launch
      Options*.
