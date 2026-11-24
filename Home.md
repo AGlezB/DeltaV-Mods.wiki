@@ -35,10 +35,16 @@ These pages explain what each mod does, for players. The code, and the notes for
 - [DroneAltPriorities](DroneAltPriorities): your tug and haul drones go for the most valuable chunks first.
 - [GeologyByMass](GeologyByMass): your geologist, your arm and your drones judge chunks by how much of a mineral they
   hold, not by what they are worth.
+- [TurretLockableFacing](TurretLockableFacing): your turrets face where their hardpoints point, at an angle you set,
+  and fire only when you pull the trigger.
+- [WeaponMaxPowerSwitch](WeaponMaxPowerSwitch): a switch, and a key, send your weapons to full power when a fight
+  comes, and back to your own settings when it is over.
 
 ### The HUD
 
 - [HudHideLabels](HudHideLabels): hides the titles on the screens of your ship's HUD.
+- [LidarContactCallout](LidarContactCallout): a crew member calls out each new LIDAR contact on the comms line, with
+  where it is.
 - [LidarLouderPing](LidarLouderPing): makes the LIDAR's ping louder, by as much as you choose.
 
 ### Money
@@ -54,9 +60,13 @@ These pages explain what each mod does, for players. The code, and the notes for
   without risking it. Its page also explains every ship and weapon in a fight.
 - [DealerNotifier](DealerNotifier): the station menu tells you when a ship you are waiting for is for sale, and the
   Dealer shows you which one.
-- [ShipCopyPaste](ShipCopyPaste): copies one ship's setup onto another ship of the same model.
+- [ShipCopyPaste](ShipCopyPaste): makes the ship you fly like another ship of the same model, in the parts you choose.
 - [ShipHighlightTypeAndPrice](ShipHighlightTypeAndPrice): makes each ship's type stand out in the Dealer and Fleet
   lists.
+- [ShipRepairAdvisor](ShipRepairAdvisor): repairs your ship the cheapest way with one button, and gets a ship ready
+  to hold your cash with another.
+- [ShipSaleAdvisor](ShipSaleAdvisor): when you sell a ship, tells you if getting it ready first would bring more cash,
+  and gets it ready for you.
 - [ShipSortByTypeAndPrice](ShipSortByTypeAndPrice): sorts the Dealer's ships by type, then by price.
 - [TransponderAltCodes](TransponderAltCodes): a ship's transponder code tells you its model, and the codes of its
   drones and other things tell you whose they are.
@@ -66,8 +76,8 @@ These pages explain what each mod does, for players. The code, and the notes for
 - [BootSkipLogos](BootSkipLogos): the game opens straight on the title screen, without the logos first.
 
 Some mods have settings, or a screen of their own, that you open by holding Shift and clicking a station menu entry or
-the simulator's button: a small **Shift** tab beside it reminds you. With a gamepad, the tab shows the two buttons to
-use instead: highlight the entry or the button, hold the first and press the second.
+a button: a small **Shift** tab beside the entry, or on the button, reminds you. With a gamepad, the tab shows the two
+buttons to use instead: highlight the entry or the button, hold the first and press the second.
 
 ## Mods that change how the game plays
 
@@ -84,8 +94,14 @@ Most of these mods only change what you see on screen. These also change how som
   first.
 - [GeologyByMass](GeologyByMass#changes-how-the-game-plays): which chunks keep a full info box, and which ones the arm
   and the drones go for.
+- [LidarContactCallout](LidarContactCallout#changes-how-the-game-plays): your crew tells you roughly where things with
+  no transponder are, before your astrogator marks them.
 - [TransponderAltCodes](TransponderAltCodes#changes-how-the-game-plays): you can tell a ship's model from its code
   before you see it.
+- [TurretLockableFacing](TurretLockableFacing#changes-how-the-game-plays): while you lock them, your turrets don't
+  aim by themselves and fire only when you pull the trigger.
+- [WeaponMaxPowerSwitch](WeaponMaxPowerSwitch#changes-how-the-game-plays): while its switch is on, your weapons fire
+  at full power during a dive, whatever you set at the station, and wear out faster.
 
 If something goes wrong in those parts of the game, try again without the mod before you report a bug to the game's
 developers: the problem may be the mod's, not the game's.

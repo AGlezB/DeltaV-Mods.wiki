@@ -14,9 +14,12 @@
 - [DiveSkipTransit](DiveSkipTransit)
 - [DroneAltPriorities](DroneAltPriorities)
 - [GeologyByMass](GeologyByMass)
+- [TurretLockableFacing](TurretLockableFacing)
+- [WeaponMaxPowerSwitch](WeaponMaxPowerSwitch)
 
 **The HUD**
 - [HudHideLabels](HudHideLabels)
+- [LidarContactCallout](LidarContactCallout)
 - [LidarLouderPing](LidarLouderPing)
 
 **Money**
@@ -28,6 +31,8 @@
 - [DealerNotifier](DealerNotifier)
 - [ShipCopyPaste](ShipCopyPaste)
 - [ShipHighlightTypeAndPrice](ShipHighlightTypeAndPrice)
+- [ShipRepairAdvisor](ShipRepairAdvisor)
+- [ShipSaleAdvisor](ShipSaleAdvisor)
 - [ShipSortByTypeAndPrice](ShipSortByTypeAndPrice)
 - [TransponderAltCodes](TransponderAltCodes)
 
