@@ -22,24 +22,35 @@ These pages explain what each mod does, for players. The code, and the notes for
 
 ### Crew
 
-- [CrewCheapHireNotifier](CrewCheapHireNotifier): the station menu tells you when someone cheap is for hire, and the
-  Hire screen shows you who.
+- [CrewCheapHireNotifier](CrewCheapHireNotifier): the station menu tells you when someone cheap is for hire, or when
+  you have more crew in a job than you want, and the crew screens show you who.
 - [CrewHighlightJobAndSalary](CrewHighlightJobAndSalary): on the crew screens, each person's job and salary stand out.
 - [CrewPerfectSort](CrewPerfectSort): sorts the crew lists: people for hire by salary, your crew by job, also when you
   pick who goes over to a derelict.
 
 ### Dives
 
+- [AstrogationConditionalAutopilot](AstrogationConditionalAutopilot): when you astrogate, the autopilot takes over only
+  for the trip back to the station.
+- [DerelictPatientCrew](DerelictPatientCrew): when a crew member at a derelict asks you something, they ask again
+  until you answer, so you never lose its EVA for answering too late.
 - [DiveDisableAdrenalineBooster](DiveDisableAdrenalineBooster): your ship's Adrenaline booster starts every dive
   switched off.
-- [DiveSkipTransit](DiveSkipTransit): skips the cutscenes of a dive, or plays the trip to and from the rings faster.
+- [DiveSkipTransit](DiveSkipTransit): skips the cutscenes of a dive, or plays the trip to and from the rings faster,
+  and can give you your ship without the game braking it for you.
 - [DroneAltPriorities](DroneAltPriorities): your tug and haul drones go for the most valuable chunks first.
 - [GeologyByMass](GeologyByMass): your geologist, your arm and your drones judge chunks by how much of a mineral they
   hold, not by what they are worth.
+- [MassDriverLeadAim](MassDriverLeadAim): your turrets' mass drivers aim ahead of a moving target, so their rounds meet
+  it.
 - [TurretLockableFacing](TurretLockableFacing): your turrets face where their hardpoints point, at an angle you set,
   and fire only when you pull the trigger.
 - [WeaponMaxPowerSwitch](WeaponMaxPowerSwitch): a switch, and a key, send your weapons to full power when a fight
   comes, and back to your own settings when it is over.
+
+### Graphics
+
+- [HideStarfield](HideStarfield): a switch in the game's settings hides the starry sky behind the rings.
 
 ### The HUD
 
@@ -88,16 +99,22 @@ Most of these mods only change what you see on screen. These also change how som
   first.
 - [ArmAltPullBehavior](ArmAltPullBehavior#changes-how-the-game-plays): how the arm brings a chunk in and holds it, and
   how fast your ship turns while it does.
+- [AstrogationConditionalAutopilot](AstrogationConditionalAutopilot#changes-how-the-game-plays): when you astrogate
+  within the rings, flying your ship up to the travel velocity is up to you.
+- [DerelictPatientCrew](DerelictPatientCrew#changes-how-the-game-plays): not answering a derelict's question in time
+  no longer ends its EVA.
 - [DiveDisableAdrenalineBooster](DiveDisableAdrenalineBooster#changes-how-the-game-plays): the Adrenaline booster
   starts every dive switched off, and that also holds back bullet time.
 - [DiveSkipTransit](DiveSkipTransit#changes-how-the-game-plays): the cutscenes are skipped, and what they would have
-  cost is worked out instead.
+  cost is worked out instead; with one switch on, braking your ship when you arrive is up to you.
 - [DroneAltPriorities](DroneAltPriorities#changes-how-the-game-plays): which chunks your tug and haul drones work on
   first.
 - [GeologyByMass](GeologyByMass#changes-how-the-game-plays): which chunks keep a full info box, and which ones the arm
   and the drones go for.
 - [LidarContactCallout](LidarContactCallout#changes-how-the-game-plays): your crew tells you roughly where things with
   no transponder are, before your astrogator marks them.
+- [MassDriverLeadAim](MassDriverLeadAim#changes-how-the-game-plays): mass drivers that aim by themselves hit moving
+  targets the game's aim misses, on every ship.
 - [TransponderAltCodes](TransponderAltCodes#changes-how-the-game-plays): you can tell a ship's model from its code
   before you see it.
 - [TurretLockableFacing](TurretLockableFacing#changes-how-the-game-plays): while you lock them, your turrets don't

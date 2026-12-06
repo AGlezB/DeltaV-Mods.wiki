@@ -1,13 +1,21 @@
-The station menu tells you when someone cheap is for hire, and the Hire screen shows you who.
+The station menu tells you when someone cheap is for hire, or when you have more crew in a job than you want, and the
+crew screens show you who.
 
 ## What changes
 
 - **The station menu.** Without the mod, the menu's Crew entry always reads *Crew*. With the mod, it reads
-  **Crew (\*)** while someone cheap is for hire, so you know when the Hire screen is worth a look without opening it
+  **Crew (\*)** while someone cheap is for hire, or while you have more people in a job than you want (see
+  [Too many in a job](#too-many-in-a-job)), so you know when the crew screens are worth a look without opening them
   every day. A small badge beside the entry tells you how to open the mod's settings (see [Settings](#settings)).
+- **The Crew screen's tabs** get the same **(\*)** to show you where to look: **Hire (\*)** while someone there is
+  cheap, **Your Crew (\*)** while you have more people in a job than you want.
 - **The Hire screen.** Everyone cheap gets a small green badge on their entry: **CCHN**, then how many people with
   their job you have hired and how many you want (its **Crew limit**, see below). Point at the badge to see your limit
   for their job, with those two numbers in words; with a gamepad, highlight their **Hire** button.
+- **Your Crew**, with **Mentor hiring** on (see [Mentors](#mentors)): each job's mentor gets a small green badge left
+  of their Education: **Mentor**, or **Mentor +1** while they have the extra place.
+- **Your Crew**, when you have more people in a job than you want: those over the limit get a small light red badge
+  left of their salary, **Excess**.
 
 | Without the mod | With the mod |
 |---|---|
@@ -29,8 +37,32 @@ would mean replacing someone, and only a cheaper hire saves you money.
 
 Your crew means everyone you have hired, also those benched or on leave, because they all draw wages.
 
-The mark and the badges update when you arrive at the station, every in-game day, when you hire or fire someone, and
-when you change a setting.
+### Too many in a job
+
+When you have more people in a job than its Crew limit, Your Crew marks the ones over the limit as **Excess**: your
+best-paid in that job, since letting them go saves the most (of two with the same salary, the one with the lower
+Education). With **Mentor hiring** on, the job's mentor is never one of them. You then decide: dismiss them, or raise
+the Crew limit. The badges go as soon as the job is back within its limit.
+
+### Mentors
+
+Every day, the game raises the Education of everyone in a job a little towards the best Education in that job. With
+the **Mentor hiring** setting on, the mod calls the crew member who has it the job's mentor (of two with the same
+Education, the better-paid), and helps you find a better one:
+
+- Someone for hire with a higher Education than your mentor gets a badge too, whatever their salary: **CCHN**, the two
+  numbers, then **Mentor**. Point at it to compare their Education with your mentor's, in percent.
+- A good mentor costs more, so while your mentor is also your best-paid in that job (or paid the same), they get a
+  place of their own: the job takes one more person than its Crew limit, shown as **+1** after the limit, and the
+  mentor's salary doesn't raise the limit for cheap hires.
+- While your mentor has that place, someone for hire counts as cheap only if they earn no more than the mentor,
+  whatever the Salary threshold says. Earning more, they would be your new best-paid, and the mentor would lose the
+  place.
+- A job with a Crew limit of 0, or nobody in it, has no mentor.
+- While your mentor has that place, the job takes one more person before anyone is **Excess**.
+
+The marks and the badges update when you arrive at the station, every in-game day, when you hire or fire someone, and
+when you change a setting. Someone you fire is back on the Hire screen at once, if they are still looking for work.
 
 ## Settings
 
@@ -49,17 +81,19 @@ The first group, *Cheap hire alert*:
 |---|---|---|---|
 | *Salary threshold* | Anyone earning this much or less counts as cheap. | 1,000 E$ | 0 E$ to 10,000 E$ |
 | *Salary tolerance* | How much more than your best-paid crew member in that job a hire may earn and still count. Below 0 %, how much less they must earn. | 10 % | −50 % to 100 % |
+| *Mentor hiring* | Gives each job a mentor, with a place of their own while they are also your best-paid there, and marks someone who would make a better mentor (see [Mentors](#mentors)). | off | on or off |
 
 Then *Crew limit*, one row per job: how many people with that job you want. It starts at 10, so no job is full until
-you lower it, and goes from 0 to 10. Each row shows how many people with that job you have hired, then the limit:
-in green when they are the same, in light red when you have hired more.
+you lower it, and goes from 0 to 10. Each row shows how many people with that job you have hired, then the limit, with
++1 while the job's mentor has a place of their own: in green when they are the same, in light red when you have hired
+more. Lower a limit below the people you have, and Your Crew marks the ones over it as **Excess** at once.
 
 ![The settings screen, with the Salary threshold selected and its description at the top, then the Cheap hire alert and Crew limit groups at their starting values, each Crew limit row after how many of that job you have hired](images/CrewCheapHireNotifier-settings.png)
 
 ## Works with other mods
 
-It works with [CrewPerfectSort](CrewPerfectSort), which sorts the Hire screen by salary (the badges stay on the right
-people), and with [CrewHighlightJobAndSalary](CrewHighlightJobAndSalary).
+It works with [CrewPerfectSort](CrewPerfectSort), which sorts the Hire screen and Your Crew (the badges stay on the
+right people), and with [CrewHighlightJobAndSalary](CrewHighlightJobAndSalary).
 
 ## Install
 
@@ -68,7 +102,12 @@ See [Installing mods](Home#installing-mods).
 <!-- wiki-values (checked by wiki.ps1)
 game-checked: 1.93.1
 CrewCheapHireNotifier/i18n/en.po CREWCHEAPHIRENOTIFIER_ALERT = "%s (*)" -> Crew (*) | images/CrewCheapHireNotifier-menu-with.png
-CrewCheapHireNotifier/i18n/en.po CREWCHEAPHIRENOTIFIER_BADGE = "%s %d/%d" | images/CrewCheapHireNotifier-hire-with.png
+CrewCheapHireNotifier/i18n/en.po CREWCHEAPHIRENOTIFIER_BADGE = "%s %d/%s" | images/CrewCheapHireNotifier-hire-with.png
+CrewCheapHireNotifier/i18n/en.po CREWCHEAPHIRENOTIFIER_MENTOR_BADGE = "%s Mentor" -> Mentor
+CrewCheapHireNotifier/i18n/en.po CREWCHEAPHIRENOTIFIER_MENTOR_LIMIT = "%s+1" -> +1
+CrewCheapHireNotifier/i18n/en.po CREWCHEAPHIRENOTIFIER_MENTOR = "Mentor" -> Mentor
+CrewCheapHireNotifier/i18n/en.po CREWCHEAPHIRENOTIFIER_MENTOR_SLOT = "Mentor +1" -> Mentor +1
+CrewCheapHireNotifier/i18n/en.po CREWCHEAPHIRENOTIFIER_EXCESS = "Excess" -> Excess
 CrewCheapHireNotifier/Badge.gd PAD_MODIFIER_NAME = "LT" -> LT
 CrewCheapHireNotifier/Badge.gd PAD_BUTTON_NAME = "X" -> X
 CrewCheapHireNotifier/i18n/en.po CREWCHEAPHIRENOTIFIER_GROUP = "Cheap hire alert" | images/CrewCheapHireNotifier-settings.png
@@ -81,6 +120,8 @@ CrewCheapHireNotifier/Settings.gd SETTINGS.salaryTolerance.default = 0.10 -> 10 
 CrewCheapHireNotifier/Settings.gd SETTINGS.salaryTolerance.min = -0.5 -> −50 %
 CrewCheapHireNotifier/Settings.gd SETTINGS.salaryTolerance.max = 1.0 -> 100 %
 CrewCheapHireNotifier/i18n/en.po CREWCHEAPHIRENOTIFIER_SALARY_TOLERANCE = "Salary tolerance" | images/CrewCheapHireNotifier-settings.png
+CrewCheapHireNotifier/Settings.gd SETTINGS.mentorHiring.default = false -> off | images/CrewCheapHireNotifier-settings.png
+CrewCheapHireNotifier/i18n/en.po CREWCHEAPHIRENOTIFIER_MENTOR_HIRING = "Mentor hiring" | images/CrewCheapHireNotifier-settings.png
 CrewCheapHireNotifier/Settings.gd SETTINGS.crewLimit.default = 10 | images/CrewCheapHireNotifier-settings.png, images/CrewCheapHireNotifier-hire-with.png
 CrewCheapHireNotifier/Settings.gd SETTINGS.crewLimit.min = 0
 CrewCheapHireNotifier/Settings.gd SETTINGS.crewLimit.max = 10

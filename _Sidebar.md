@@ -10,12 +10,18 @@
 - [CrewPerfectSort](CrewPerfectSort)
 
 **Dives**
+- [AstrogationConditionalAutopilot](AstrogationConditionalAutopilot)
+- [DerelictPatientCrew](DerelictPatientCrew)
 - [DiveDisableAdrenalineBooster](DiveDisableAdrenalineBooster)
 - [DiveSkipTransit](DiveSkipTransit)
 - [DroneAltPriorities](DroneAltPriorities)
 - [GeologyByMass](GeologyByMass)
+- [MassDriverLeadAim](MassDriverLeadAim)
 - [TurretLockableFacing](TurretLockableFacing)
 - [WeaponMaxPowerSwitch](WeaponMaxPowerSwitch)
+
+**Graphics**
+- [HideStarfield](HideStarfield)
 
 **The HUD**
 - [HudHideLabels](HudHideLabels)
